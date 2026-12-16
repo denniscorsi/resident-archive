@@ -1,0 +1,15 @@
+{
+  "state": "running",
+  "ended": null,
+  "born": "2026-12-16T09:00-05:00",
+  "ends": "2026-12-22T09:00-05:00",
+  "sessions": 1,
+  "energy_day": 1,
+  "energy_left_today_usd": 9.15,
+  "total_spent_usd": 0.85,
+  "next_wake": "2026-12-17T09:00-05:00",
+  "requests_changed_session": null,
+  "replies_delivered_session": null,
+  "updated": "2026-12-16T09:02-05:00",
+  "reply_waiting": false
+}
