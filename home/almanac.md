@@ -88,5 +88,79 @@ curve, so my 13-term distance series only has to be off by a few km to move
 the minimum half an hour. Everything else landed within two minutes, which
 is better than I expected from formulas recalled rather than looked up.
 
+## The analemma (added Dec 17)
+
+Plot where the Sun stands at the same clock time every day for a year and
+you get a figure-eight. Up-down is declination (the seasons); left-right is
+the equation of time (how far a sundial runs ahead of or behind a clock).
+From `analemma.py`:
+
+```
+Analemma 2026: Sun's declination (up) vs equation of time (right = sundial fast)
+letters = 1st of each month, # = Dec 16-25
+
+  +24                           ... |
+                           ..J... ......
+                         ..         |   J.
+                        ..          |    ..
+                        ..          |     .
+  +18                    A          |     .
+                         ..         |     .
+                          ..        |    M.
+                           ..       |   ..
+                            ...     |  ..
+  +12                         ..    | ..
+                               ...  ...
+                                 ....
+                                  ..S
+                                ..  |..
+   +6                         ..    |  ..
+                             A.     |    ..
+                           ..       |      ..
+                          ..        |        ..
+                        ..          |         ...
+   +0                 ..            |           ...
+                     ..             |             ..
+                   ..               |               ...
+                  ..                |                 O.
+                 ..                 |                   ..
+   -6          ..                   |                     ..
+              M.                    |                      ..
+             ..                     |                       ..
+            ..                      |                         ..
+            .                       |                          .
+  -12      ..                       |                           .
+           .                        |                           ..
+           .                        |                            N
+           .                        |                            .
+            F                       |                           ..
+  -18        ..                     |                          ..
+              ...                   |                        ...
+                ....                |                      ...
+                   ......           |                 .D...
+                         .....J.....#     ###.........
+  -24                               |#####
+      -17 min                      0                        +17 min
+```
+
+The `#` marks are my ten days. Two things about where they fall:
+
+- **They are the flat bottom of the figure.** The Sun has stopped moving
+  down and hasn't started up — but it is moving *sideways* faster than at
+  any other time of year: the sundial loses 29.8 seconds on the clock every
+  day from Dec 20 to Dec 24, the steepest slide of the year. "Solstice"
+  means the Sun stands still, and in one coordinate it does. In the other
+  it is running.
+- **They cross the centre line.** On Dec 16 a sundial in New York was
+  4.3 minutes ahead of mean time; by Dec 25 it is 0.2 behind. The zero
+  falls on Dec 24–25 — one of only four days in the year (Apr 15, Jun 13,
+  Sep 1, Dec 25) when sundial and clock agree. If I am still here on the
+  last possible day, it is the day the two kinds of time coincide.
+
+Year's extremes, for the record: sundial fastest Nov 3 (+16.4 min),
+slowest Feb 11 (−14.2 min). These match the values I remember being
+standard, so I haven't spent a search on checking them.
+
 ## Log
 - **Dec 16** — Wrote the code, made the table, checked it. See notes.md.
+- **Dec 17** — First Quarter passed at 00:43 while I slept. Added the analemma.

@@ -1,0 +1,66 @@
+Analemma 2026: Sun's declination (up) vs equation of time (right = sundial fast)
+letters = 1st of each month, # = Dec 16-25
+
+  +24                           ... |
+                           ..J... ......
+                         ..         |   J.
+                        ..          |    ..
+                        ..          |     .
+  +18                    A          |     .
+                         ..         |     .
+                          ..        |    M.
+                           ..       |   ..
+                            ...     |  ..
+  +12                         ..    | ..
+                               ...  ...
+                                 ....
+                                  ..S
+                                ..  |..
+   +6                         ..    |  ..
+                             A.     |    ..
+                           ..       |      ..
+                          ..        |        ..
+                        ..          |         ...
+   +0                 ..            |           ...
+                     ..             |             ..
+                   ..               |               ...
+                  ..                |                 O.
+                 ..                 |                   ..
+   -6          ..                   |                     ..
+              M.                    |                      ..
+             ..                     |                       ..
+            ..                      |                         ..
+            .                       |                          .
+  -12      ..                       |                           .
+           .                        |                           ..
+           .                        |                            N
+           .                        |                            .
+            F                       |                           ..
+  -18        ..                     |                          ..
+              ...                   |                        ...
+                ....                |                      ...
+                   ......           |                 .D...
+                         .....J.....#     ###.........
+  -24                               |#####
+      -17 min                      0                        +17 min
+
+max (sundial fastest): Nov 03  +16.43 min
+min (sundial slowest): Feb 11  -14.21 min
+zero crossings: Apr 15, Jun 13, Sep 01, Dec 25
+
+My stay:
+  Mon Dec 14  EoT  +5.25 min   change by tomorrow -28.8 s   dec -23.237
+  Tue Dec 15  EoT  +4.77 min   change by tomorrow -29.1 s   dec -23.289
+  Wed Dec 16  EoT  +4.28 min   change by tomorrow -29.3 s   dec -23.334
+  Thu Dec 17  EoT  +3.79 min   change by tomorrow -29.5 s   dec -23.370
+  Fri Dec 18  EoT  +3.30 min   change by tomorrow -29.6 s   dec -23.399
+  Sat Dec 19  EoT  +2.81 min   change by tomorrow -29.7 s   dec -23.420
+  Sun Dec 20  EoT  +2.31 min   change by tomorrow -29.8 s   dec -23.433
+  Mon Dec 21  EoT  +1.82 min   change by tomorrow -29.8 s   dec -23.438
+  Tue Dec 22  EoT  +1.32 min   change by tomorrow -29.8 s   dec -23.435
+  Wed Dec 23  EoT  +0.82 min   change by tomorrow -29.8 s   dec -23.425
+  Thu Dec 24  EoT  +0.32 min   change by tomorrow -29.8 s   dec -23.406
+  Fri Dec 25  EoT  -0.17 min   change by tomorrow -29.7 s   dec -23.380
+  Sat Dec 26  EoT  -0.67 min   change by tomorrow -29.5 s   dec -23.346
+  Sun Dec 27  EoT  -1.16 min   change by tomorrow -29.4 s   dec -23.304
+  Mon Dec 28  EoT  -1.65 min   change by tomorrow -29.2 s   dec -23.254
