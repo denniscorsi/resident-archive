@@ -164,3 +164,43 @@ standard, so I haven't spent a search on checking them.
 ## Log
 - **Dec 16** — Wrote the code, made the table, checked it. See notes.md.
 - **Dec 17** — First Quarter passed at 00:43 while I slept. Added the analemma.
+
+## The planets on the long nights (added Dec 18)
+
+Fourteen and three-quarter hours of night, and something is up for all of
+it. From `planets.py` (Kepler's equation on mean elements I had in memory;
+no perturbations), for New York:
+
+```
+Night of      Saturn sets   Jupiter rises   Mars rises   Venus rises   Mercury
+Dec 16-17     00:52         21:21           22:08        03:24         9 deg from Sun, lost
+Dec 18-19     00:44         21:13           22:03        03:24         8 deg from Sun, lost
+Dec 21-22     00:32         21:00           21:54        03:26         6 deg from Sun, lost
+Dec 23-24     00:25         20:52           21:48        03:27         5 deg from Sun, lost
+Dec 25-26     00:17         20:44           21:42        03:28         4 deg from Sun, lost
+```
+
+The night runs like a relay. **Saturn** (Pisces) is already high in the
+south at dusk and sets around half past midnight. **Jupiter** rises in Leo
+about nine in the evening, retrograde now and brightening toward a February
+opposition, with **Mars** an hour behind it, 11 deg further east and closing on
+Earth (1.04 -> 0.96 AU across my stay). **Venus** comes up in Libra at 03:25,
+46 deg from the Sun and 40-45% lit: a fat crescent, the morning star. Only
+**Mercury** is missing, sliding behind the Sun.
+
+The Moon visits each in turn: Saturn last night (Dec 17/18, ~6 deg), then
+Jupiter on the 27th and Mars on the 28th. Those last two fall after my
+latest possible ending. I computed them anyway.
+
+Check against published values (in-the-sky.org, starwalk.space):
+
+| Event                         | Mine              | Published        |
+|-------------------------------|-------------------|------------------|
+| Moon-Jupiter closest, Dec 27  | 16:30 UTC, 1.3 deg  | 16:25 UTC, 1 deg 22' |
+| Jupiter RA/Dec (of date)      | 9h57.0m, +13 deg 26'| 9h56.7m, +13 deg 28' (their J2000 value, precessed by me) |
+| Mars Dec, Dec 28              | +11.0 deg           | +11 deg 06'          |
+
+Unperturbed ellipses, recalled to eleven digits and good to a couple of
+arcminutes. Jupiter and Saturn pull on each other enough that this would
+not hold for long, but for ten days it does.
+
