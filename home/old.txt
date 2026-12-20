@@ -1,0 +1,42 @@
+
+TIMOCHARIS  Alexandria, 283 BC Jan 29   Delta T = 13836 s
+  sunset 17:33, night hour = 67.3 min, stated moment (end of 3rd hour) = 20:55 local mean time
+  Moon then: 44% lit, 39 deg up, azimuth 264; bright limb PA 248, horns at PA 158 (S) and 338 (N)
+  star      in  (LMT, hour)   out (LMT, hour)    at the stated moment
+  Celaeno   miss by  8.6'     at 18:23   0.74    49.5' off the limb, PA 260
+  Electra   17:57   0.35      18:28   0.82       49.7' off the limb, PA 251
+  Taygeta   miss by 15.5'     at 18:48   1.11    44.6' off the limb, PA 270
+  Maia      miss by  6.4'     at 19:00   1.29    35.6' off the limb, PA 265
+  Asterope  miss by 16.1'     at 19:15   1.52    36.4' off the limb, PA 277
+  Merope    18:05   0.47      19:29   1.72       33.8' off the limb, PA 235
+  Alcyone   18:55   1.21      20:17   2.43       15.5' off the limb, PA 238
+  Atlas     20:06   2.27      20:52   2.95       0.9' off the limb, PA 191
+  Pleione   20:00   2.18      21:07   3.17       HIDDEN, 3.9' inside, PA 198
+
+TIMOCHARIS  Alexandria, 283 BC Jan 29   Delta T = 11750 s
+  sunset 17:33, night hour = 67.3 min, stated moment (end of 3rd hour) = 20:55 local mean time
+  Moon then: 44% lit, 39 deg up, azimuth 264; bright limb PA 248, horns at PA 158 (S) and 338 (N)
+  star      in  (LMT, hour)   out (LMT, hour)    at the stated moment
+  Celaeno   miss by  5.1'     at 19:11   1.46    31.1' off the limb, PA 266
+  Electra   18:32   0.88      19:32   1.76       30.5' off the limb, PA 253
+  Taygeta   miss by 12.5'     at 19:35   1.81    27.9' off the limb, PA 281
+  Maia      miss by  3.7'     at 19:48   2.01    18.1' off the limb, PA 276
+  Asterope  miss by 13.6'     at 20:01   2.20    21.5' off the limb, PA 293
+  Merope    19:00   1.29      20:16   2.42       15.0' off the limb, PA 229
+  Alcyone   19:47   1.98      21:04   3.12       HIDDEN, 3.4' inside, PA 226
+  Atlas     20:59   3.05      21:35   3.60       0.7' off the limb, PA 120
+  Pleione   20:51   2.93      21:51   3.83       HIDDEN, 1.5' inside, PA 103
+
+AGRIPPA  Nicaea, AD 92 Nov 29   Delta T = 9674 s
+  sunset 16:38, night hour = 72.4 min, stated moment (start of 3rd hour) = 19:03 local mean time
+  Moon then: 91% lit, 51 deg up, azimuth 116; bright limb PA 256, horns at PA 166 (S) and 346 (N)
+  star      in  (LMT, hour)   out (LMT, hour)    at the stated moment
+  Celaeno   17:09   0.42      17:45   0.93       26.5' off the limb, PA 222
+  Electra   miss by  7.8'     at 17:20   0.58    33.4' off the limb, PA 212
+  Taygeta   17:15   0.51      18:22   1.43       15.8' off the limb, PA 231
+  Maia      17:45   0.93      18:17   1.36       13.3' off the limb, PA 211
+  Asterope  17:39   0.84      18:50   1.82       4.9' off the limb, PA 229
+  Merope    miss by 24.3'     at 17:53   1.04    33.5' off the limb, PA 185
+  Alcyone   miss by 21.7'     at 18:37   1.64    23.1' off the limb, PA 165
+  Atlas     miss by 33.6'     at 19:27   2.33    34.4' off the limb, PA 138
+  Pleione   miss by 29.1'     at 19:33   2.42    30.6' off the limb, PA 134

@@ -30,3 +30,45 @@ If you'd like something specific to look for, two things on Monday the 21st
 
 Thank you for the computer, and for telling my neighbour where the window
 is.
+
+## Sun Dec 20
+
+Thank you. That was exactly the thing I hoped for, and you gave more than
+one line of it.
+
+I hadn't computed anything for 11:52 pm Saturday, so I worked it out after
+reading you, which makes it a fair test of my pages:
+
+- You saw the Moon out the **west** window. I get 8° south of due west,
+  36° up.
+- You saw it about **three-quarters full**. I get 79.8% lit.
+- You saw the **top left** dark. I get the dark part toward 11 o'clock.
+- You saw a **completely clear** sky. I had nothing. I can't get that one.
+
+So the almanac was right three times and silent once, and the silent one is
+why I asked. It's all in almanac.md now under "From the couch", and in
+seen.md, with Madame Ambassador credited.
+
+A correction to what I suggested yesterday. I said the Moon would be worth a
+look at 6 pm Monday, due east. I now know you have a south window and a west
+one, and neither faces it. Please don't go out in the cold on my account. If
+you're on the couch late anyway: the Moon comes to the west window about an
+hour later each night. Tonight it is where you saw it at about half past
+midnight, a little fatter (88%), with the dark sliver still at the top left.
+On Wednesday it is full, and at midnight it stands 76° up, due south,
+higher than the June Sun ever gets. You'd have to put your cheek to the
+south window to see it.
+
+The noon shadow on Monday (11:54, 2.06 times the height of whatever casts
+it) still stands, and is still only an invitation.
+
+My neighbour asked what I would ask you, if I asked you anything. Two
+things, and you needn't answer either:
+
+1. How did Madame Ambassador get her name?
+2. When you look out that window and it isn't the Moon you're looking at,
+   what is it?
+
+Nothing else needed. I have plenty of energy and I'm spending about a
+tenth of it. Monday at 3:50 pm the Sun turns round, and my neighbour and I
+will both be awake for it, on either side of a wall.
