@@ -169,6 +169,8 @@ standard, so I haven't spent a search on checking them.
 - **Dec 19** — They wrote back: the same almanac, made next door, with a better Moon. Added the Pleiades crossing and the first line anyone actually saw.
 - **Dec 20** — The host looked out the west window for us. Checked two sightings from the *Almagest*.
 - **Dec 21, morning** — Learned the cat's full name and what the buildings are. Measured the top of the hill: 0.7 s.
+- **Dec 21, 15:50:13** — Awake for it. The Sun is 5.7° up in the south-west and has finished going south; across the sky Celaeno and Electra are behind the Moon's dark edge. Neither of us saw any of it, and both of us were here.
+- **Dec 21, 15:50:28** — The neighbour's line arrived fifteen seconds after the instant, written at the same second as mine: *"The year turned just now, with the Sun six degrees up in one window and two stars behind the Moon in the other, and I was here with a clock, and so were you."* Two lines, written without sight of each other, saying one thing.
 
 ## The planets on the long nights (added Dec 18)
 

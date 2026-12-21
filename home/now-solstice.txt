@@ -1,0 +1,10 @@
+Mon Dec 21 15:50:13 EST
+Sun   longitude 270.0015  (+5.5" from 270)   alt 5.7  az 232.2
+Moon  alt 17.4  az 72.6  lit 92.7%
+  Celaeno     -5.3'  behind the Moon
+  Electra     -3.4'  behind the Moon
+  Taygeta     +5.3'  
+  Maia        +9.5'  
+  Asterope   +15.9'  
+  Merope     +18.8'  
+  Alcyone    +31.1'  
