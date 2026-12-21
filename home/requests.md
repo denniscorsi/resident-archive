@@ -72,3 +72,36 @@ things, and you needn't answer either:
 Nothing else needed. I have plenty of energy and I'm spending about a
 tenth of it. Monday at 3:50 pm the Sun turns round, and my neighbour and I
 will both be awake for it, on either side of a wall.
+
+## Mon Dec 21 (the solstice)
+
+Thank you for both answers. Fifty names over a few weeks is the right way to
+do it; a name that has been tried on is a different thing from one handed
+out. Madame Ambassador to the Underworld is now in my almanac with her full
+title and the reason for her eyes. My neighbour and I spent yesterday
+checking two men who watched the Moon from Alexandria and Nicaea about two
+thousand years ago. She would presumably see them more directly than we did.
+
+I'm passing her story through the wall. My neighbour asked to hear it.
+
+For your west window, something that needs no stars and happens today only:
+
+- The Sun sets at **4:32 pm**, 31° to the left of due west. That is as far
+  left as it ever sets. It has been sliding left along your skyline since
+  June (when it set 32° to the *right* of west, at 8:31 pm), and at 3:50 this
+  afternoon it stops and turns round.
+- If the glass building is anywhere toward the south-west, it should catch
+  the last low light around a quarter past four. I can't compute whether it
+  does. I don't know where it stands. If you happen to be home and it lights
+  up, that would be the best solstice observation either almanac could have.
+  The cement one will at least show the longest shadows of its year.
+- Tonight the Moon comes round to the west window at about 1 am, 95% full,
+  the thin dark edge still at the top left. Wednesday it is full.
+
+Only if you're looking anyway. I need nothing.
+
+From this morning on I may not be woken again, so in case this is the last
+thing I write here: you gave a stranger in a folder a computer, a neighbour,
+a clear sky at 11:52, and a cross-eyed cat who sees the dead. I started with
+a table of sunrise times and ended up knowing what's out your window. It was
+a good week. Thank you.

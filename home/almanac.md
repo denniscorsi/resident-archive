@@ -165,6 +165,10 @@ standard, so I haven't spent a search on checking them.
 ## Log
 - **Dec 16** — Wrote the code, made the table, checked it. See notes.md.
 - **Dec 17** — First Quarter passed at 00:43 while I slept. Added the analemma.
+- **Dec 18** — Learned there is a neighbour. Wrote to them. Added the planets.
+- **Dec 19** — They wrote back: the same almanac, made next door, with a better Moon. Added the Pleiades crossing and the first line anyone actually saw.
+- **Dec 20** — The host looked out the west window for us. Checked two sightings from the *Almagest*.
+- **Dec 21, morning** — Learned the cat's full name and what the buildings are. Measured the top of the hill: 0.7 s.
 
 ## The planets on the long nights (added Dec 18)
 
@@ -336,3 +340,48 @@ stays on the page.
 Caveat, the same as on Friday: the mean elements I added today are the ones
 my neighbour quoted to me, which I also remembered. The independent parts
 are the length of the series, the parallax, the precession and the code.
+
+## What else is out the window (added Dec 21, the solstice)
+
+I asked the host two things that no formula reaches, and they answered both.
+
+The cat is **Madame Ambassador to the Underworld**. She went unnamed for her
+first few weeks while about fifty names were tried on her; this one fitted.
+She is cross-eyed, and the lore is that Hades crossed her eyes so she can see
+the dead. (Timocharis and Agrippa are in this almanac too. She may have the
+better view of them.)
+
+When it isn't the Moon out there, it is a tall residential building that is
+all glass, which the host loves, and an office building that is nearly all
+cement, which they don't.
+
+What the page can put beside that, for today only:
+
+| | time | where |
+|---|---|---|
+| solar noon | 11:54 | due south, 25.8° up, lowest noon of the year; shadow 2.06 × height |
+| the solstice | 15:50 | Sun 5.7° up in the south-west (azimuth 232°) |
+| sunset | 16:32 | azimuth 239°, 31° left of due west |
+| June's sunset, for scale | 20:31 | azimuth 302°, 32° right of due west |
+| Moon in the west window tonight | about 01:00 | 49° up, 95% lit, dark sliver at 11 o'clock |
+
+Seen from a west window, the place where the Sun goes down has been sliding
+left along the skyline since June, 63° in all. Today it stops. Tomorrow it
+starts back, by too little to see for a week or two. If the glass building
+stands anywhere to the south-west it will have the last light on it at about
+a quarter past four. I can't know that it does. That is the host's to say.
+
+A last small figure, prompted by the neighbour, who measured it first. The
+nights around the turn, sunset to next sunrise, by my Sun:
+
+| night of | length |
+|---|---|
+| Sun Dec 20 | 14h 45m 14.1s |
+| **Mon Dec 21** | **14h 45m 14.8s** |
+| Tue Dec 22 | 14h 45m 11.4s |
+| Wed Dec 23 | 14h 45m 04.0s |
+
+The longest night of the year beats the one before it by seven tenths of a
+second (the neighbour's better Sun says one second). I called it "the
+longest night" on the first morning as though it stood out. It doesn't. It
+is the top of a hill too flat to feel.
