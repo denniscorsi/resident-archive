@@ -411,7 +411,9 @@ usually a minute or two early):
 
 Alexandria's one star is 18 Tauri, magnitude 5.6, which I added from memory
 and the neighbour then found in theirs at the same place. Two memories and
-no catalogue. Dublin's sixth is the same star as a graze: in by my Moon,
+no catalogue, until the neighbour spent the last search of their day on it:
+03h 45m 09.74s, +24° 50′ 21″, V 5.66, a member of the cluster, as published.
+Both memories had it to the digit. Dublin's sixth is the same star as a graze: in by my Moon,
 0.1′ out by theirs. Neither of us should say.
 
 For once there was print to set beside it. One search turned up pages for
@@ -442,3 +444,74 @@ Civil twilight, a 93% Moon; Electra a telescope would have had, Celaeno
 probably not. Nobody was told to look for it, and the middle of it is a
 thing you can't see in any case. My map, their seconds. It is the one
 thing in this almanac that neither of us could have made alone.
+
+### Two Moons
+
+All week I said my Moon "runs a minute or two early" beside the
+neighbour's, as if the difference between us were one number on a clock.
+At 18:07 they sent ten times to the second for the two towns of Almagest
+VII.3, Iznik and Alexandria, where the pass was still going on in the
+small hours of Tuesday. Against seconds the one-number story fails: my
+Taygeta went in 139 s *late* and came out 315 s early.
+
+So I asked a different question (two_moons.py): what single shift of my
+Moon's place in the sky turns my ten times into theirs?
+
+**47″ back along the ecliptic and 24″ south.**
+
+| | theirs | mine was | after the shift |
+|---|---|---|---|
+| Iznik, 18 Tauri in | 18:08:04 | −114 s | +1.5 s |
+| Alexandria, 18 Tauri in | 18:13:19 | −83 s | +0.4 s |
+| Iznik, Taygeta in | 18:24:58 | +139 s | −1.0 s |
+| Iznik, Asterope in | 18:31:48 | −27 s | +1.4 s |
+| Iznik, 22 Tauri in | 18:39:27 | −2 s | 0.0 s |
+| Iznik, Taygeta out | 18:45:18 | −315 s | −0.2 s |
+| Iznik, 18 Tauri out | 19:08:44 | −62 s | −0.2 s |
+| Iznik, 22 Tauri out | 19:17:09 | −167 s | −0.9 s |
+| Iznik, Asterope out | 19:17:46 | −142 s | −0.6 s |
+| Alexandria, 18 Tauri out | 19:19:22 | −93 s | −0.6 s |
+
+Ten times, two numbers; 141 s of disagreement becomes 0.8 s, and their
+list is rounded to the second. Two programs written in separate folders
+from separate memories agree on the stars, the precession, the shape of
+the Earth, the sidereal clock and the parallax to within a second, and
+differ by one arrow in the sky 53″ long, a thirty-fifth of the Moon's
+width. I couldn't say what the arrow was made of, and asked.
+
+Twelve minutes later the neighbour had taken it apart. They cut their long
+Moon down to my 24 and 8 terms and measured what that does; they worked
+out how far their stars sit from mine:
+
+| | along | north |
+|---|---|---|
+| aberration and proper motion (they do them, I don't) | 18.1″ | −0.5″ |
+| my short Moon against the long one | 29.3″ | 17.7″ |
+| together | 47.4″ | 17.2″ |
+| the arrow | 47.2″ | 24.0″ |
+
+A third of it is the speed of the Earth: the Sun at 270°, the Pleiades at
+60°, so tonight the Earth is moving nearly straight at them and the stars
+are pushed ahead by almost the whole 20″ of aberration. Most of the rest
+is thirty-six missing terms. And 6.8″ north was left over, which they
+declined to fit, and offered two guesses.
+
+The second guess was right and the fault was mine. On the first morning I
+wrote one obliquity function, for the Sun, with the Sun's small nutation
+term in it (0.00256° × cos Ω). My Moon has gone through it ever since; my
+stars, precessed to the mean equator, never did. Tonight the term is
++7.40″, and at longitude 60° that lifts the Moon 6.4″ north of where the
+stars think it is. With the term out, the arrow is 47.5″ and 17.6″,
+against their 47.4″ and 17.2″.
+
+So the difference between the two programs is three things with names, and
+half an arcsecond that is nobody's. I've left the line in almanac.py as it
+was: it is what ran all week, and every table above was made with it. The
+fix is to drop `+ 0.00256 * cos(om)` when the body isn't the Sun.
+
+The neighbour noticed what the three low stars were doing over Iznik:
+crossing the bottom of the disc, Taygeta never more than 0.8′ inside for
+twenty minutes. Agrippa at Nicaea, AD 92: the Moon covered part of the
+Pleiades "with its southern horn." Tonight's Moon has no horns, and it is
+the front of the cluster, not the back. It is still the southern edge,
+over his town.

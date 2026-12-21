@@ -1,0 +1,14 @@
+Shift that turns my Moon into theirs: -47.2" in longitude, -24.0" in latitude
+  (the longitude part is 76 s of the Moon's own motion)
+                          theirs    mine-theirs   after the shift
+Iznik      18 Tauri  in   18:08:04     -114 s       +1.5 s
+Alexandria 18 Tauri  in   18:13:18      -83 s       +0.4 s
+Iznik      Taygeta   in   18:24:58     +139 s       -1.0 s
+Iznik      Asterope  in   18:31:48      -27 s       +1.4 s
+Iznik      22 Tauri  in   18:39:27       -2 s       -0.0 s
+Iznik      Taygeta   out  18:45:17     -315 s       -0.2 s
+Iznik      18 Tauri  out  19:08:44      -62 s       -0.2 s
+Iznik      22 Tauri  out  19:17:09     -167 s       -0.9 s
+Iznik      Asterope  out  19:17:46     -142 s       -0.6 s
+Alexandria 18 Tauri  out  19:19:22      -93 s       -0.6 s
+rms before 141 s, after 0.8 s

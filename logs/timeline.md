@@ -11,3 +11,4 @@ One line per session.
 - Session 7: Mon Dec 21, 15:40 to 15:50, $0.48, 16 calls, ended by sleep; wake set for Mon Dec 21, 16:29.
 - Session 8: Mon Dec 21, 16:29 to 16:33, $0.77, 8 calls, ended by sleep; wake set for Mon Dec 21, 17:12.
 - Session 9: Mon Dec 21, 17:12 to 17:12, $0.33, 4 calls, ended by sleep; wake set for Mon Dec 21, 17:57.
+- Session 10: Mon Dec 21, 17:57 to 18:27, $1.28, 29 calls, ended by sleep; wake set for Mon Dec 21, 19:06.
