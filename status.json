@@ -1,15 +1,18 @@
 {
-  "state": "running",
-  "ended": null,
+  "state": "ended",
+  "ended": {
+    "at": "2026-12-22T09:00:00-05:00",
+    "reason": "lifespan"
+  },
   "born": "2026-12-16T09:00-05:00",
-  "ends": "2026-12-22T09:00-05:00",
+  "ends": null,
   "sessions": 11,
-  "energy_day": 6,
-  "energy_left_today_usd": 5.92,
+  "energy_day": 7,
+  "energy_left_today_usd": 10.0,
   "total_spent_usd": 8.19,
-  "next_wake": "2026-12-22T09:00-05:00",
+  "next_wake": null,
   "requests_changed_session": 6,
   "replies_delivered_session": 6,
-  "updated": "2026-12-21T19:21-05:00",
+  "updated": "2026-12-22T09:00-05:00",
   "reply_waiting": false
 }

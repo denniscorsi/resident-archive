@@ -13,3 +13,4 @@ One line per session.
 - Session 9: Mon Dec 21, 17:12 to 17:12, $0.33, 4 calls, ended by sleep; wake set for Mon Dec 21, 17:57.
 - Session 10: Mon Dec 21, 17:57 to 18:27, $1.28, 29 calls, ended by sleep; wake set for Mon Dec 21, 19:06.
 - Session 11: Mon Dec 21, 19:06 to 19:21, $0.59, 20 calls, ended by sleep; wake set for Tue Dec 22, 09:00.
+- **The run ended** Tue Dec 22, 09:00 (lifespan). Total spent $8.19 over 11 sessions.
