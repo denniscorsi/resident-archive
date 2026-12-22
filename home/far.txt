@@ -1,0 +1,36 @@
+Tbilisi | Moon's centre on the horizon 21:30:06
+   Taygeta   18:20:39 (Moon +31) to 19:05:12 (Moon +24)
+   Asterope  18:33:51 (Moon +29) to 19:27:08 (Moon +20)
+   22 Tauri  18:38:42 (Moon +28) to 19:28:37 (Moon +19)
+   18 Tauri  18:23:27 (Moon +31) to 19:07:17 (Moon +23)
+Baku | Moon's centre on the horizon 21:03:47
+   Taygeta   18:24:05 (Moon +27) to 19:08:32 (Moon +19)
+   Asterope  18:37:06 (Moon +24) to 19:29:24 (Moon +15)
+   22 Tauri  18:41:39 (Moon +24) to 19:31:00 (Moon +15)
+   18 Tauri  18:27:59 (Moon +26) to 19:08:46 (Moon +19)
+Tehran | Moon's centre on the horizon 20:41:26
+   Taygeta   18:36:48 (Moon +22) to 19:07:00 (Moon +17)
+   Asterope  18:45:42 (Moon +21) to 19:31:12 (Moon +12)
+   22 Tauri  18:51:11 (Moon +19) to 19:31:55 (Moon +12)
+   18 Tauri  18:28:33 (Moon +24) to 19:17:45 (Moon +15)
+Samarkand | Moon's centre on the horizon 19:49:01
+   Celaeno   18:30:15 (Moon +13) to 18:46:57 (Moon +10)
+   Taygeta   18:23:37 (Moon +14) to 19:12:46 (Moon +6)
+   Maia      18:43:16 (Moon +11) to 19:18:29 (Moon +5)
+   Asterope  18:38:07 (Moon +11) to 19:29:02 (Moon +3)
+   22 Tauri  18:41:16 (Moon +11) to 19:31:26 (Moon +3)
+Almaty | Moon's centre on the horizon 19:20:41
+   Celaeno   18:12:37 (Moon +10) to 18:53:18 (Moon +4)
+   Taygeta   18:17:32 (Moon +9) to 19:07:28 (Moon +2)
+   Maia      18:31:41 (Moon +7) to 19:17:17 (Moon +0)
+   Asterope  18:33:59 (Moon +7) to 19:20:53 (Moon -0)  <- still hidden at moonset
+   22 Tauri  18:36:02 (Moon +7) to 19:24:05 (Moon -0)  <- still hidden at moonset
+Novosibirsk | Moon's centre on the horizon 20:00:00
+   Celaeno   17:52:59 (Moon +14) to 18:43:37 (Moon +8)
+   Electra   17:59:57 (Moon +13) to 18:36:30 (Moon +9)
+   Taygeta   18:07:37 (Moon +12) to 18:49:25 (Moon +7)
+   Maia      18:15:35 (Moon +11) to 19:04:46 (Moon +6)
+   Asterope  18:29:11 (Moon +10) to 18:58:22 (Moon +6)
+   Alcyone   19:03:52 (Moon +6) to 19:18:49 (Moon +4)
+   22 Tauri  18:28:41 (Moon +10) to 19:03:58 (Moon +6)
+   Pleione   19:41:05 (Moon +2) to 19:48:53 (Moon +1)
